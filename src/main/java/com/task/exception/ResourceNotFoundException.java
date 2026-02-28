@@ -1,0 +1,7 @@
+package com.task.exception;
+
+public class ResourceNotFoundException extends RuntimeException {
+    public ResourceNotFoundException(String resourceName, String fieldName, Object value) {
+        super(resourceName + " not found with " + fieldName + ":" + value);
+    }
+}
